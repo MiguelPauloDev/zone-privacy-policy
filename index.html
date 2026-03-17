@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — ZONE</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+      line-height: 1.7;
+      padding: 0 16px 80px;
+    }
+
+    header {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 56px 0 40px;
+      border-bottom: 1px solid #21262d;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .logo-icon {
+      width: 48px;
+      height: 48px;
+      background: #1a9e47;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      font-weight: 900;
+      color: #fff;
+      letter-spacing: -1px;
+    }
+
+    .logo-name {
+      font-size: 22px;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: 2px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: #7d8590;
+      font-size: 14px;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding-top: 40px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 600;
+      color: #3fb950;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 12px;
+    }
+
+    p {
+      color: #c9d1d9;
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      color: #c9d1d9;
+      font-size: 15px;
+      padding: 6px 0 6px 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: "·";
+      position: absolute;
+      left: 0;
+      color: #3fb950;
+      font-weight: 700;
+    }
+
+    .card {
+      background: #161b22;
+      border: 1px solid #21262d;
+      border-radius: 12px;
+      padding: 20px 24px;
+    }
+
+    .highlight {
+      color: #3fb950;
+      font-weight: 600;
+    }
+
+    a {
+      color: #3fb950;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      max-width: 720px;
+      margin: 40px auto 0;
+      padding-top: 24px;
+      border-top: 1px solid #21262d;
+      font-size: 13px;
+      color: #7d8590;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <div class="logo-icon">Z</div>
+      <span class="logo-name">ZONE</span>
+    </div>
+    <h1>Política de Privacidade</h1>
+    <p class="subtitle">Última actualização: Março de 2026</p>
+  </header>
+
+  <main>
+
+    <section>
+      <p>
+        A ZONE é uma aplicação móvel para organização de jogos de equipa. Esta Política de Privacidade
+        explica de forma clara que dados recolhemos, como os utilizamos e quais os teus direitos.
+        Ao usar a ZONE, aceitas as práticas descritas neste documento.
+      </p>
+    </section>
+
+    <section>
+      <h2>1. Dados que recolhemos</h2>
+      <div class="card">
+        <ul>
+          <li><span class="highlight">Nome</span> — para identificação no perfil e na equipa</li>
+          <li><span class="highlight">Endereço de e-mail</span> — para autenticação na conta</li>
+          <li><span class="highlight">Dados da equipa</span> — nome da equipa, código de convite, papel (capitão / jogador)</li>
+          <li><span class="highlight">Dados de jogos</span> — datas, locais, modalidades, presenças e resultados</li>
+          <li><span class="highlight">Disponibilidade semanal</span> — dias da semana que marcas como disponível</li>
+          <li><span class="highlight">Token de notificação (APNs)</span> — para envio de notificações push, se autorizares</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Como usamos os dados</h2>
+      <p>Os teus dados são usados exclusivamente para:</p>
+      <ul>
+        <li>Criar e gerir a tua conta e equipa</li>
+        <li>Organizar jogos, convocatórias e desafios entre equipas</li>
+        <li>Enviar notificações sobre jogos e presenças (apenas se autorizares)</li>
+        <li>Mostrar estatísticas da equipa e histórico de jogos</li>
+      </ul>
+      <p>
+        <span class="highlight">Não vendemos, partilhamos nem cedemos os teus dados a terceiros</span>
+        para fins comerciais ou publicitários.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Armazenamento e segurança</h2>
+      <p>
+        Os dados são armazenados de forma segura na plataforma
+        <a href="https://supabase.com" target="_blank" rel="noopener">Supabase</a>,
+        com encriptação em repouso e em trânsito (HTTPS/TLS).
+        O acesso à base de dados é protegido por autenticação e políticas de controlo de acesso por linha (RLS).
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Os teus direitos</h2>
+      <p>Tens direito a:</p>
+      <ul>
+        <li><span class="highlight">Aceder</span> aos teus dados pessoais a qualquer momento</li>
+        <li><span class="highlight">Corrigir</span> o teu nome ou e-mail no perfil da app</li>
+        <li><span class="highlight">Eliminar</span> a tua conta directamente na app em <em>Perfil → Eliminar conta</em></li>
+        <li><span class="highlight">Revogar</span> permissões de notificação nas Definições do teu iPhone</li>
+      </ul>
+      <p>
+        A eliminação da conta apaga permanentemente todos os teus dados, incluindo presenças,
+        votos e histórico de jogos. Esta acção é irreversível.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Retenção de dados</h2>
+      <p>
+        Os dados são mantidos enquanto a conta estiver activa. Ao eliminares a conta,
+        todos os dados associados são apagados automaticamente da nossa base de dados.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Notificações push</h2>
+      <p>
+        As notificações são opcionais. Podes activá-las ou desactivá-las a qualquer momento
+        em <em>Definições do iPhone → ZONE → Notificações</em>.
+        O token de dispositivo usado para envio de notificações é armazenado de forma segura
+        e nunca partilhado com terceiros.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Menores de idade</h2>
+      <p>
+        A ZONE não é destinada a utilizadores com menos de 13 anos.
+        Não recolhemos intencionalmente dados de menores. Se tomares conhecimento de que
+        uma criança criou uma conta, contacta-nos para que possamos remover os dados.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Alterações a esta política</h2>
+      <p>
+        Podemos actualizar esta política ocasionalmente. Quando o fizermos, a data de
+        "última actualização" no topo desta página será revista. O uso continuado da app
+        após a publicação de alterações constitui aceitação das mesmas.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. Contacto</h2>
+      <div class="card">
+        <p style="margin-bottom:4px;">Para questões sobre privacidade ou pedidos de eliminação de dados:</p>
+        <p style="margin-bottom:0;"><a href="mailto:suporte@zone-app.io">suporte@zone-app.io</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 ZONE. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
